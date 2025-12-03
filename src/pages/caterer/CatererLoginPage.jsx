@@ -173,7 +173,7 @@ const CatererLoginPage = () => {
     const handleSubmit = async (e) => {
         e.preventDefault();
         setError('');
-        const result = await login(email, password);
+        const result = await login(email, password, 'caterer');
         if (result.success && result.user) {
             if (result.user.role === UserRole.CATERER) {
                 const from = location.state?.from?.pathname || '/caterer';

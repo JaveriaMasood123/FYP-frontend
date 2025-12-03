@@ -354,6 +354,8 @@ const HomePage = () => {
     "https://images.unsplash.com/photo-1577308873518-7fd772788ec6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fEZhbWlseSUyMEZlYXN0JTIwUGFja2FnZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
 
     "https://plus.unsplash.com/premium_photo-1670426500867-519c487c744d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDQ1fHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=600",
+
+    
   ];
 
   const featuredItems = menuItems.slice(0, 8).map((item, index) => ({

@@ -171,7 +171,7 @@ const AdminLoginPage = () => {
         e.preventDefault();
         setError('');
         
-        const result = await login(email, password);
+        const result = await login(email, password, "admin");
 
         if (result.success && result.user) {
             if (result.user.role === 'ADMIN') {

@@ -203,7 +203,7 @@ const MenuItemDetailPage = () => {
                             <input
                                 id="quantity"
                                 type="number"
-                                value={quantity}
+                                value={quantity || 1}
                                 onChange={e => setQuantity(Math.max(1, parseInt(e.target.value) || 1))}
                                 className="w-16 text-center py-2 border-l border-r"
                                 style={{ borderColor: '#123458', color: '#030303' }}
@@ -250,7 +250,9 @@ const MenuItemDetailPage = () => {
                     <h2 className="text-2xl font-bold mb-6" style={{ color: '#030303' }}>You Might Also Like</h2>
                     <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {relatedItems.map(relatedItem => (
-                            <MenuItemCard key={relatedItem.id} item={relatedItem} />
+                           // <MenuItemCard key={relatedItem._id} item={relatedItem} />
+
+                           <MenuItemCard key={relatedItem.id || relatedItem._id} item={relatedItem} />//new
                         ))}
                     </div>
                 </div>
